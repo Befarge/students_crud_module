@@ -1,0 +1,4 @@
+/Users/evgenijvenikov/Yandex.Disk.localized/Проекты/TutorialC/ProjectTest/cmake/CMakeFiles/dynst.dir
+/Users/evgenijvenikov/Yandex.Disk.localized/Проекты/TutorialC/ProjectTest/cmake/CMakeFiles/app.dir
+/Users/evgenijvenikov/Yandex.Disk.localized/Проекты/TutorialC/ProjectTest/cmake/CMakeFiles/edit_cache.dir
+/Users/evgenijvenikov/Yandex.Disk.localized/Проекты/TutorialC/ProjectTest/cmake/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/cc  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/app.dir/src/main.c.o -o app  -Wl,-rpath,/Users/evgenijvenikov/Yandex.Disk.localized/Проекты/TutorialC/ProjectTest/cmake libdynst.dylib

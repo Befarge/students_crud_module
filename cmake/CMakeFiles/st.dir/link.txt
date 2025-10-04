@@ -1,0 +1,1 @@
+/usr/bin/cc  -arch arm64 -dynamiclib -Wl,-headerpad_max_install_names -o libst.dylib -install_name @rpath/libst.dylib CMakeFiles/st.dir/lib/st_crud.c.o
